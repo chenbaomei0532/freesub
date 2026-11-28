@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 泰国 (Thailand) 01 (移动家宽) - xiaohe
-  server: 130.94.25.12
+- name: 🇮🇩 印尼 (Indonesia) 01 (移动家宽) - xiaohe
+  server: 130.94.95.126
   port: 443
   udp: true
   type: vless
@@ -21,12 +21,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 泰国 (Thailand) 01 (移动家宽) - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 (移动家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 泰国 (Thailand) 01 (移动家宽) - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 (移动家宽) - xiaohe
 rules:
 - MATCH,PROXIES
