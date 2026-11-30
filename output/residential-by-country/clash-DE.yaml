@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe
-  server: 47.254.170.95
+  server: 31.59.179.210
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  type: vless
+  uuid: 5f4052c9-180f-49a4-b99b-e8f2715e6fab
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gr3.xt-game.top
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

@@ -27,16 +27,13 @@
     {
       "type": "vless",
       "tag": "🇦🇹 奥地利 (Austria) 03 - xiaohe",
-      "server": "ancient-haze-d203.vpnetwork3567.workers.dev",
+      "server": "159.195.201.188",
       "server_port": 443,
-      "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "uuid": "179b1898-1662-4085-907c-8717de536f2b",
       "tls": {
         "enabled": true,
-        "server_name": "ancient-haze-d203.vpnetwork3567.workers.dev",
+        "server_name": "xray-vless-179b-farham4377.xhostd.app",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -44,19 +41,11 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/vless",
         "headers": {
-          "Host": "ancient-haze-d203.vpnetwork3567.workers.dev"
+          "Host": "xray-vless-179b-farham4377.xhostd.app"
         }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 04 - xiaohe",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
       "type": "selector",
@@ -65,8 +54,7 @@
         "auto",
         "🇦🇹 奥地利 (Austria) 01 - xiaohe",
         "🇦🇹 奥地利 (Austria) 02 - xiaohe",
-        "🇦🇹 奥地利 (Austria) 03 - xiaohe",
-        "🇦🇹 奥地利 (Austria) 04 - xiaohe"
+        "🇦🇹 奥地利 (Austria) 03 - xiaohe"
       ]
     },
     {
@@ -75,8 +63,7 @@
       "outbounds": [
         "🇦🇹 奥地利 (Austria) 01 - xiaohe",
         "🇦🇹 奥地利 (Austria) 02 - xiaohe",
-        "🇦🇹 奥地利 (Austria) 03 - xiaohe",
-        "🇦🇹 奥地利 (Austria) 04 - xiaohe"
+        "🇦🇹 奥地利 (Austria) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
