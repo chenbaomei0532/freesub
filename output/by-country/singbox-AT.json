@@ -25,16 +25,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 03 - xiaohe",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    },
-    {
       "type": "vless",
-      "tag": "🇦🇹 奥地利 (Austria) 04 - xiaohe",
+      "tag": "🇦🇹 奥地利 (Austria) 03 - xiaohe",
       "server": "ancient-haze-d203.vpnetwork3567.workers.dev",
       "server_port": 443,
       "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
@@ -57,6 +49,14 @@
           "Host": "ancient-haze-d203.vpnetwork3567.workers.dev"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇹 奥地利 (Austria) 04 - xiaohe",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
       "type": "selector",
