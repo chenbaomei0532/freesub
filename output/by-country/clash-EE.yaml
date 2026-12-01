@@ -16,18 +16,33 @@ proxies:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: 8c5d1aac44870976
   servername: frames.larchstatic.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  server: ee1-g4i.wcloud.su
+  port: 3257
+  udp: true
+  type: vless
+  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
+  tls: true
+  servername: ee1-g4i.wcloud.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
 rules:
 - MATCH,PROXIES

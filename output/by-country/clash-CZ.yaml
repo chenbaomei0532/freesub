@@ -9,7 +9,7 @@ proxies:
   port: 2083
   udp: true
   type: vless
-  uuid: b731fc0d-e9b4-4c37-afb5-6e8d26279216
+  uuid: 7933fe1d-c948-4bd5-87b7-b4ba530cf3c4
   tls: true
   servername: onecloudstream.com
   skip-cert-verify: false
@@ -17,17 +17,34 @@ proxies:
   network: ws
   ws-opts:
     path: /vless-ws
+- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
+  server: 130.78.25.129
+  port: 34812
+  udp: true
+  type: vless
+  uuid: 366d045b-511c-416f-8083-f469fcd58d1a
+  tls: true
+  reality-opts:
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  servername: cz2.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 02 - xiaohe
 rules:
 - MATCH,PROXIES

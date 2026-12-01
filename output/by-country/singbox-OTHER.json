@@ -5,18 +5,20 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe",
-      "server": "31.59.179.210",
+      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
+      "server": "172.64.146.66",
       "server_port": 443,
-      "uuid": "5f4052c9-180f-49a4-b99b-e8f2715e6fab",
-      "flow": "xtls-rprx-vision",
+      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
       "tls": {
         "enabled": true,
-        "server_name": "gr3.xt-game.top",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vl-53580685",
+        "headers": {
+          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
         }
       }
     },
@@ -25,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (移动家宽) - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
