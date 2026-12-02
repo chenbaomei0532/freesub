@@ -6,16 +6,16 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
-      "server": "144.31.174.2",
+      "server": "153.76.190.31",
       "server_port": 2083,
-      "uuid": "7933fe1d-c948-4bd5-87b7-b4ba530cf3c4",
+      "uuid": "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd",
       "tls": {
         "enabled": true,
-        "server_name": "onecloudstream.com",
+        "server_name": "speedtestmark.com",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "ios"
         }
       },
       "transport": {
@@ -24,44 +24,18 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
-      "server": "130.78.25.129",
-      "server_port": 34812,
-      "uuid": "366d045b-511c-416f-8083-f469fcd58d1a",
-      "tls": {
-        "enabled": true,
-        "server_name": "cz2.jetstoreapp.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
-          "short_id": "8643513c64b7f35e"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "7acacc2cc9d3"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - xiaohe",
-        "🇨🇿 捷克 (Czech) 02 - xiaohe"
+        "🇨🇿 捷克 (Czech) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - xiaohe",
-        "🇨🇿 捷克 (Czech) 02 - xiaohe"
+        "🇨🇿 捷克 (Czech) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
