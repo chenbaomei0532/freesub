@@ -5,60 +5,51 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 89.125.234.17
-  port: 443
+  server: 217.30.10.44
+  port: 9062
   udp: true
-  type: vless
-  uuid: dcfe9ade-e389-4689-b36c-1f2827f04dd8
-  tls: true
-  reality-opts:
-    public-key: DTB_LQmbrwBORbeu13lB58tzqiQyy4zUb56C09976XE
-    short-id: e2321203446eb1d9
-  servername: def108g.pl18.nodegate.club
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ac02516f3cf9
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 89.40.1.66
+  server: 144.31.171.1
   port: 443
   udp: true
   type: vless
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  tls: true
-  reality-opts:
-    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-    short-id: 5a315c38f545398e
-  servername: 4f008dg.pl9.nodegate.club
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c93d46252fef
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 144.31.171.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 3c9afat.pl4.nodegate.club
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 45.194.66.177
   port: 443
   udp: true
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 153.56.231.249
+  port: 443
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   tls: true
   reality-opts:
-    public-key: yZq38R9ZNPnB6UVZtz6VxfMqJtRtQuuN7BbvSIN5CVY
-    short-id: e8744db3979e7814
-  servername: 3c9afat.pl4.nodegate.club
-  client-fingerprint: firefox
+    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+    short-id: 761e084bfa7e0c78
+  servername: b1fca7g.pl11.hopnode.icu
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9de69a52a650
 - name: 🇵🇱 波兰 (Poland) 05 - xiaohe
   server: 150.251.113.34
   port: 443
