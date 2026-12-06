@@ -32,7 +32,7 @@ proxies:
   udp: true
   type: hysteria2
   password: maintell
-  sni: bing.com
+  sni: bing.comsocks5%3a%2f%2f152.70.237.238%3a3128
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 05 - xiaohe
   server: 152.67.200.82
@@ -40,7 +40,7 @@ proxies:
   udp: true
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: vk.com
+  sni: google.com
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 06 - xiaohe
   server: 152.69.226.63
@@ -62,7 +62,7 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
