@@ -4,23 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
+      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - xiaohe",
-      "server": "3456f1.cloudflare.182682.xyz",
+      "server": "47.254.200.156",
       "server_port": 443,
-      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-      "tls": {
-        "enabled": true,
-        "server_name": "44-ml-2.ccc4vortex.top",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images",
-        "headers": {
-          "Host": "44-ml-2.ccc4vortex.top"
-        }
-      }
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
