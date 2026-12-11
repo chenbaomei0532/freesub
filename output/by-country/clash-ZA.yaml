@@ -5,18 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 南非 (South Africa) 01 - xiaohe
-  server: 187.55.160.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: 35f3139f-2921-4cf3-8f8d-eee004cbfb94
-  tls: true
-  servername: alder-fen.cdn.cachefleet.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-- name: 🇿🇦 南非 (South Africa) 02 - xiaohe
   server: 102.133.165.160
   port: 16233
   udp: true
@@ -29,13 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇿🇦 南非 (South Africa) 01 - xiaohe
-  - 🇿🇦 南非 (South Africa) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇿🇦 南非 (South Africa) 01 - xiaohe
-  - 🇿🇦 南非 (South Africa) 02 - xiaohe
 rules:
 - MATCH,PROXIES
