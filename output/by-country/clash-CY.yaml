@@ -4,12 +4,12 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: shieldheart.safezone.cv
-  port: 7030
+- name: 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+  server: riality-germany4-cc.gamelip.ir
+  port: 110
   udp: true
   type: vmess
-  uuid: Telegram_MojiVPN
+  uuid: 4ee7fb31-f719-42ef-86c2-f482b701e53d
   alterId: 0
   cipher: auto
 proxy-groups:
@@ -17,12 +17,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
 rules:
 - MATCH,PROXIES
