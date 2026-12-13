@@ -5,32 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 222.167.237.177
+  server: 222.167.237.236
   port: 443
   udp: true
   type: vless
-  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
+  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
   tls: true
-  servername: myrtle-sound.cdn.cachefleet.com
+  servername: tansy-crest.cdn.cachefleet.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: 86851c9f1da3ba07
+    grpc-service-name: 3fa1cdac1830d911
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 185.178.208.167
-  port: 443
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 130.49.10.5
+  port: 8443
   udp: true
   type: vless
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
+  uuid: 00754787-07b0-f4b2-912e-a73ac0adcfb0
   tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  reality-opts:
+    public-key: -GbQJg3bnEGEVFjVaRRu01cgF1f0K_maI4d5MWtMb28
+  servername: www.epson.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: TunService
 proxy-groups:
 - name: PROXIES
   type: select
@@ -38,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
