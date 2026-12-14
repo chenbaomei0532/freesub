@@ -6,39 +6,25 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
   server: 217.30.10.44
-  port: 9042
+  port: 9006
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 217.30.10.44
-  port: 9099
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 45.198.0.190
-  port: 2224
+  server: 177.3.252.240
+  port: 8443
   udp: true
   type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  uuid: 5ea74f77-96e6-447e-9f7a-4d7e6d370d3e
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+    public-key: SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI
+    short-id: a1ab5a56bccba12e
+  servername: hub.zadonat.net
+  client-fingerprint: safari
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: 45.198.0.190
   port: 8446
   udp: true
@@ -51,21 +37,21 @@ proxies:
     short-id: a1b2c3d4e5f646
   servername: www.nvidia.com
   client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 144.31.171.12
-  port: 443
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 45.198.0.190
+  port: 2224
   udp: true
   type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  flow: xtls-rprx-vision
   tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
-  server: pl3.omgcloud.ru
+  reality-opts:
+    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
+    short-id: cd
+  servername: www.nvidia.com
+  client-fingerprint: randomized
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 91.196.161.76
   port: 443
   udp: true
   type: vless
@@ -76,6 +62,61 @@ proxies:
     public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
   servername: pl3.omgcloud.ru
   client-fingerprint: edge
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+  server: 31.59.159.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: c1f0c792-b2d8-49f0-a56f-a8a304f2bfa6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: pol.milas.top
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+  server: pl-01-01.kibosub.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0ef9107b-1eee-4e2e-bfe2-a62c91db7576
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: d2QXVNMTOQId1hkH2QjgwSmmiAmV1VzuTGqKx60JLUs
+  servername: pl-01-01.kibosub.com
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+  server: 177.3.252.155
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6b8c81fc-a8a8-4888-b063-163b35eb93d5
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rn.q1t.fun
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
+  server: entry12.hagrid-connected.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: c40c6200-a858-2139-b5c5-f712904f77c0
+  flow: xtls-rprx-vision
+  tls: true
+  servername: entry12.hagrid-connected.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
+  sni: static.24ip.me
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -88,6 +129,9 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
+  - 🇵🇱 波兰 (Poland) 08 - xiaohe
+  - 🇵🇱 波兰 (Poland) 09 - xiaohe
+  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -100,5 +144,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
+  - 🇵🇱 波兰 (Poland) 08 - xiaohe
+  - 🇵🇱 波兰 (Poland) 09 - xiaohe
+  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 rules:
 - MATCH,PROXIES
