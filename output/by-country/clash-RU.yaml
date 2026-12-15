@@ -13,6 +13,7 @@ proxies:
   tls: true
   servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07

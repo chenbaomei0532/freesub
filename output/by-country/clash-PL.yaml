@@ -5,26 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 177.3.252.240
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 5ea74f77-96e6-447e-9f7a-4d7e6d370d3e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI
-    short-id: a1ab5a56bccba12e
-  servername: hub.zadonat.net
-  client-fingerprint: safari
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: 45.198.0.190
   port: 8446
   udp: true
@@ -36,8 +16,20 @@ proxies:
     public-key: w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8
     short-id: a1b2c3d4e5f646
   servername: www.nvidia.com
-  client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  client-fingerprint: random
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: 45.198.0.190
   port: 2224
   udp: true
@@ -49,74 +41,63 @@ proxies:
     public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
     short-id: cd
   servername: www.nvidia.com
-  client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 91.196.161.76
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 83.168.122.242
   port: 443
   udp: true
   type: vless
-  uuid: 7f595d0e-3400-40f3-b375-75dc9bc23f73
+  uuid: c652df52-2136-4826-beed-3906dd419a46
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
-  servername: pl3.omgcloud.ru
-  client-fingerprint: edge
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 31.59.159.11
-  port: 443
-  udp: true
-  type: vless
-  uuid: c1f0c792-b2d8-49f0-a56f-a8a304f2bfa6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: pol.milas.top
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
-  server: pl-01-01.kibosub.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0ef9107b-1eee-4e2e-bfe2-a62c91db7576
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: d2QXVNMTOQId1hkH2QjgwSmmiAmV1VzuTGqKx60JLUs
-  servername: pl-01-01.kibosub.com
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
-  server: 177.3.252.155
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6b8c81fc-a8a8-4888-b063-163b35eb93d5
-  flow: xtls-rprx-vision
-  tls: true
-  servername: rn.q1t.fun
+  servername: pine-cabinet-l26.river-fishing.org
   skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
-  server: entry12.hagrid-connected.com
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 188.130.139.13
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: figuno.karzino-connected.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
+  server: 188.130.231.154
   port: 443
   udp: true
   type: vless
-  uuid: c40c6200-a858-2139-b5c5-f712904f77c0
+  uuid: 7e52bf66-c09a-2139-9b8c-8fe7541ff2dc
   flow: xtls-rprx-vision
   tls: true
   servername: entry12.hagrid-connected.com
   skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
-  server: 151.115.101.137
+- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+  server: plk.milas.click
   port: 443
   udp: true
-  type: trojan
-  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
-  sni: static.24ip.me
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+  server: 188.130.233.23
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: loravu.karzino-connected.com
   skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -130,8 +111,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
   - 🇵🇱 波兰 (Poland) 08 - xiaohe
-  - 🇵🇱 波兰 (Poland) 09 - xiaohe
-  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -145,7 +124,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 06 - xiaohe
   - 🇵🇱 波兰 (Poland) 07 - xiaohe
   - 🇵🇱 波兰 (Poland) 08 - xiaohe
-  - 🇵🇱 波兰 (Poland) 09 - xiaohe
-  - 🇵🇱 波兰 (Poland) 10 - xiaohe
 rules:
 - MATCH,PROXIES
