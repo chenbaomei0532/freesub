@@ -11,7 +11,7 @@
       "password": "da2ba9e8-dccd-44a5-ac80-dacbe128609c",
       "tls": {
         "enabled": true,
-        "server_name": "www.biliimg.com",
+        "server_name": "op.bcv1.com",
         "insecure": true
       }
     },

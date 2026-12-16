@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: trojan
   password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
-  sni: www.biliimg.com
+  sni: op.bcv1.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
