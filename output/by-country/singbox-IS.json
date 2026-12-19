@@ -46,16 +46,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇸 冰岛 (Iceland) 04 - xiaohe",
-      "server": "45.133.192.254",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
-      "tag": "🇮🇸 冰岛 (Iceland) 05 - xiaohe",
+      "tag": "🇮🇸 冰岛 (Iceland) 04 - xiaohe",
       "server": "leviko-is3633.shopingggg.ir",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -65,6 +57,14 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇸 冰岛 (Iceland) 05 - xiaohe",
+      "server": "45.133.192.254",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
