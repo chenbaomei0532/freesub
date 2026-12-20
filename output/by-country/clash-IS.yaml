@@ -36,7 +36,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇸 冰岛 (Iceland) 04 - xiaohe
-  server: leviko-is3633.shopingggg.ir
+  server: 158.173.199.15
   port: 11371
   udp: true
   type: vmess
