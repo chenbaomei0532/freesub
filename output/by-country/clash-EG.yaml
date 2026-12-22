@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇬 埃及 (Egypt) 02 - xiaohe
-  server: 87.83.235.15
+  server: 87.83.235.6
   port: 11371
   udp: true
   type: vmess
@@ -27,7 +27,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇬 埃及 (Egypt) 03 - xiaohe
-  server: 87.83.235.6
+  server: 87.83.235.15
   port: 11371
   udp: true
   type: vmess
