@@ -35,8 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇳🇵 尼泊尔 (Nepal) 03 - xiaohe",
-      "server": "147.136.86.8",
-      "server_port": 1270,
+      "server": "147.136.86.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -67,6 +67,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇳🇵 尼泊尔 (Nepal) 05 - xiaohe",
+      "server": "147.136.86.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -74,7 +87,8 @@
         "🇳🇵 尼泊尔 (Nepal) 01 - xiaohe",
         "🇳🇵 尼泊尔 (Nepal) 02 - xiaohe",
         "🇳🇵 尼泊尔 (Nepal) 03 - xiaohe",
-        "🇳🇵 尼泊尔 (Nepal) 04 - xiaohe"
+        "🇳🇵 尼泊尔 (Nepal) 04 - xiaohe",
+        "🇳🇵 尼泊尔 (Nepal) 05 - xiaohe"
       ]
     },
     {
@@ -84,7 +98,8 @@
         "🇳🇵 尼泊尔 (Nepal) 01 - xiaohe",
         "🇳🇵 尼泊尔 (Nepal) 02 - xiaohe",
         "🇳🇵 尼泊尔 (Nepal) 03 - xiaohe",
-        "🇳🇵 尼泊尔 (Nepal) 04 - xiaohe"
+        "🇳🇵 尼泊尔 (Nepal) 04 - xiaohe",
+        "🇳🇵 尼泊尔 (Nepal) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
