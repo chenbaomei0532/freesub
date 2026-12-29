@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe
-  server: 157.90.163.56
+- name: 🌐 其他地区 (Other) 01 - xiaohe
+  server: 104.16.230.132
   port: 443
   udp: true
   type: vless
-  uuid: fc66f21f-419c-41ff-8753-2c4c96a29dfd
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   tls: true
-  servername: nam.node-37.ir
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /
+    path: /AXiiovrXQp
     headers:
-      Host: nam.node-37.ir
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe
+  - 🌐 其他地区 (Other) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe
+  - 🌐 其他地区 (Other) 01 - xiaohe
 rules:
 - MATCH,PROXIES
