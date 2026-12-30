@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.16.230.132
+  server: lay-prairie-corporation-lines.trycloudflare.com
   port: 443
   udp: true
   type: vless
