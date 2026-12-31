@@ -5,8 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
-  server: 87.82.206.6
-  port: 11371
+  server: 87.82.206.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
-  server: 87.82.206.15
+  server: 87.82.206.6
   port: 11371
   udp: true
   type: vmess
@@ -38,8 +38,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  server: 87.82.206.8
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -49,18 +49,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
-  server: 195.123.208.230
+  server: 31.58.46.233
   port: 443
   udp: true
-  type: vless
-  uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
-    short-id: 0487227ce0c90d69
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
+  type: trojan
+  password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm
+  sni: lv.bloody-vpn.fun
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: reserve
 - name: 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
   server: 195.123.213.218
   port: 443
