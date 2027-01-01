@@ -31,8 +31,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: 82.110.49.6
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -42,8 +42,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -75,7 +75,7 @@ proxies:
     public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
     short-id: 4cb9141a44121f49
   servername: www.ubuntu.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
