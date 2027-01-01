@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇳🇴 挪威 (Norway) 01 - xiaohe",
-      "server": "217.79.117.20",
+      "server": "82.40.51.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -32,8 +32,8 @@
     {
       "type": "vmess",
       "tag": "🇳🇴 挪威 (Norway) 03 - xiaohe",
-      "server": "84.75.165.6",
-      "server_port": 11371,
+      "server": "84.75.165.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -58,8 +58,8 @@
     {
       "type": "vmess",
       "tag": "🇳🇴 挪威 (Norway) 05 - xiaohe",
-      "server": "82.40.51.17",
-      "server_port": 1270,
+      "server": "84.75.165.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -71,7 +71,7 @@
     {
       "type": "vmess",
       "tag": "🇳🇴 挪威 (Norway) 06 - xiaohe",
-      "server": "84.75.165.17",
+      "server": "217.79.117.20",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
